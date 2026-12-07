@@ -1,0 +1,35 @@
+<!--
+  Ben Breaux brand: the <head> lines every page uses, and the name lockup.
+  Put the four icon files from marks/ at the site root, next to index.html:
+    favicon.ico, favicon.svg (a copy of compass-mark.svg), favicon-32.png, apple-touch-icon.png.
+  A page that can't serve files (for example a Worker that returns HTML from code)
+  inlines the mark as an SVG data URI instead; components/404.html shows how.
+-->
+
+<!-- 1. Inside <head> -->
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#201913" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- 2. The name lockup: mark + name, one link home. 36px mark, 0.5rem gap. -->
+<a class="brand" href="https://benbreaux.com/" aria-label="Ben Breaux, home">
+  <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#201913"/><circle cx="32" cy="32" r="23" fill="#FAF7F2"/><path d="M32 9V14M32 50V55M9 32H14M50 32H55" stroke="#201913" stroke-width="3"/><path d="M48 16L27 27L32 32Z" fill="#C2703D"/><path d="M48 16L32 32L37 37Z" fill="#9A5A2E"/><path d="M16 48L27 27L32 32Z" fill="#44403C"/><path d="M16 48L32 32L37 37Z" fill="#201913"/><circle cx="32" cy="32" r="4" fill="#FAF7F2"/></svg>
+  <span>Ben Breaux</span>
+</a>
+
+<!-- 3. Its CSS (uses the tokens) -->
+<style>
+  .brand {
+    display: inline-flex; align-items: center; gap: var(--space-2);
+    min-height: var(--hit-min); color: var(--color-fg); text-decoration: none;
+    font: var(--weight-semibold) var(--text-lg) / 1 var(--font-display);
+    letter-spacing: var(--tracking-name);
+  }
+  .brand svg { width: 2.25rem; height: 2.25rem; flex: none; }
+</style>

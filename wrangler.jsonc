@@ -1,0 +1,13 @@
+// Serves this repo as a static site at kit.bromo.cc (Cloudflare Workers static assets).
+// Deploying creates the kit.bromo.cc DNS record and makes the kit public. Ben's yes first.
+{
+  "name": "brand-kit",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "kit.bromo.cc", "custom_domain": true }]
+}

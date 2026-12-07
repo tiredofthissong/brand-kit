@@ -1,0 +1,26 @@
+# Ben Breaux brand and site-build kit
+
+> Brand rules, design tokens, the compass mark, components and hosting patterns for building Ben Breaux websites and apps. Agents start at AGENTS.md.
+
+Site: https://kit.bromo.cc (each file below opens as plain text at its path)
+
+## Start
+- [AGENTS.md](AGENTS.md): read order, rules that don't bend, how to start a page, hand-off
+
+## Brand
+- [brand/BRAND.md](brand/BRAND.md): idea, mark, name lockup, colour, type, shape, motion, voice
+- [tokens/base.css](tokens/base.css): foundation tokens (load first)
+- [tokens/brand.css](tokens/brand.css): brand tokens, light and dark (load second)
+- [tokens/tokens.json](tokens/tokens.json): hex mirror
+
+## Build
+- [guides/UI-RULES.md](guides/UI-RULES.md): interface quality rules
+- [guides/SITE-BUILD.md](guides/SITE-BUILD.md): hosting, domains, 404, redirects, private apps, links-page rule
+- [guides/CHECKLIST.md](guides/CHECKLIST.md): checks before done
+
+## Files
+- [marks/compass-mark.svg](marks/compass-mark.svg): the mark
+- [components/head.html](components/head.html): head block and name lockup
+- [components/404.html](components/404.html): the 404 page
+- [components/starter.html](components/starter.html): starter page
+- [kit.json](kit.json): file list as JSON

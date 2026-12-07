@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page title | Ben Breaux</title>
+<meta name="description" content="One sentence about this page.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#201913" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!--
+  Ben Breaux starter page. Copy it as index.html and build from here.
+  Demo copy of starter.html for the kit site; it loads the tokens from ../tokens/.
+  In your own project, copy tokens/base.css and tokens/brand.css next to the page
+  (brand.css loads the two fonts). Load order matters: base, then brand.
+-->
+<link rel="stylesheet" href="../tokens/base.css">
+<link rel="stylesheet" href="../tokens/brand.css">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100dvh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    padding-block: var(--space-5);
+    padding-inline: max(var(--space-4), env(safe-area-inset-left, 0px));
+  }
+  .top, main, footer { width: 100%; max-width: var(--content-max); margin-inline: auto; }
+
+  .brand {
+    display: inline-flex; align-items: center; gap: var(--space-2);
+    min-height: var(--hit-min); color: var(--color-fg); text-decoration: none;
+    font: var(--weight-semibold) var(--text-lg) / 1 var(--font-display);
+    letter-spacing: var(--tracking-name);
+  }
+  .brand svg { width: 2.25rem; height: 2.25rem; flex: none; }
+
+  main { display: grid; align-content: center; gap: var(--space-4); padding-block: var(--space-8); }
+  h1 {
+    font-size: var(--text-3xl); font-weight: 700; letter-spacing: var(--tracking-display);
+    max-width: 18ch;
+  }
+  .lead { color: var(--color-muted); font-size: var(--text-lg); }
+  .accent { color: var(--color-accent-strong); }
+
+  .actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-2); }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: var(--hit-min); padding: 0 var(--space-6);
+    border-radius: var(--radius-control);
+    font: var(--weight-semibold) var(--text-base) / 1 var(--font-body);
+    text-decoration: none;
+  }
+  .btn-primary { background: var(--color-btn); color: var(--color-btn-fg); }
+  .btn-secondary { color: var(--color-fg); box-shadow: inset 0 0 0 1.5px var(--color-border-strong); }
+  @media (hover: hover) {
+    .btn-primary:hover { background: var(--color-btn-hover); }
+    .btn-secondary:hover { background: var(--color-surface); }
+  }
+  .btn:active { transform: scale(var(--press-scale)); }
+
+  footer { color: var(--color-muted); font-size: var(--text-sm); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .btn { transition: transform var(--duration-instant) var(--ease-out), background-color var(--duration-normal) var(--ease-out); }
+  }
+</style>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="https://benbreaux.com/" aria-label="Ben Breaux, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#201913"/><circle cx="32" cy="32" r="23" fill="#FAF7F2"/><path d="M32 9V14M32 50V55M9 32H14M50 32H55" stroke="#201913" stroke-width="3"/><path d="M48 16L27 27L32 32Z" fill="#C2703D"/><path d="M48 16L32 32L37 37Z" fill="#9A5A2E"/><path d="M16 48L27 27L32 32Z" fill="#44403C"/><path d="M16 48L32 32L37 37Z" fill="#201913"/><circle cx="32" cy="32" r="4" fill="#FAF7F2"/></svg>
+      <span>Ben Breaux</span>
+    </a>
+  </header>
+
+  <main>
+    <h1>A heading that says the <span class="accent">one thing</span></h1>
+    <p class="lead">One or two plain sentences on what this page is for. Placeholder copy: Ben reviews any words about him before they ship.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#">Do the main thing</a>
+      <a class="btn btn-secondary" href="#">A second option</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>Ben Breaux</p>
+  </footer>
+</body>
+</html>

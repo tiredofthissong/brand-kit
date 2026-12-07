@@ -1,0 +1,73 @@
+{
+  "docs": [
+    {
+      "id": "readme",
+      "name": "README",
+      "path": "README.md"
+    },
+    {
+      "id": "agents",
+      "name": "AGENTS",
+      "path": "AGENTS.md"
+    },
+    {
+      "id": "brand",
+      "name": "Brand",
+      "path": "brand/BRAND.md"
+    },
+    {
+      "id": "ui",
+      "name": "UI rules",
+      "path": "guides/UI-RULES.md"
+    },
+    {
+      "id": "build",
+      "name": "Site build",
+      "path": "guides/SITE-BUILD.md"
+    },
+    {
+      "id": "checklist",
+      "name": "Checklist",
+      "path": "guides/CHECKLIST.md"
+    },
+    {
+      "id": "changelog",
+      "name": "Changelog",
+      "path": "CHANGELOG.md"
+    }
+  ],
+  "files": [
+    ".assetsignore",
+    ".gitignore",
+    "404.html",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "README.md",
+    "_headers",
+    "apple-touch-icon.png",
+    "brand/BRAND.md",
+    "components/404.html",
+    "components/head.html",
+    "components/starter-demo.html",
+    "components/starter.html",
+    "favicon.ico",
+    "favicon.svg",
+    "guides/CHECKLIST.md",
+    "guides/SITE-BUILD.md",
+    "guides/UI-RULES.md",
+    "index.html",
+    "llms.txt",
+    "marks/apple-touch-icon.png",
+    "marks/compass-mark-mono.svg",
+    "marks/compass-mark.svg",
+    "marks/favicon-16.png",
+    "marks/favicon-32.png",
+    "marks/favicon.ico",
+    "tokens/base.css",
+    "tokens/brand.css",
+    "tokens/tokens.json",
+    "tools/build_manifest.py",
+    "tools/check_contrast.py",
+    "wrangler.jsonc"
+  ]
+}

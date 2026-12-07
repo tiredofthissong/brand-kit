@@ -1,0 +1,165 @@
+/*
+  Base design tokens, v0.1
+  The neutral foundation under every Ben Breaux page: type scale, spacing,
+  radius steps, elevation, motion, sizes and layers. Load this FIRST, then
+  tokens/brand.css, which replaces the colours and the type faces.
+
+  Components use the semantic names (--color-*, --space-*, ...), never raw values.
+
+  Dark mode: follows the system preference unless the root has
+  data-theme="light"; data-theme="dark" forces dark.
+*/
+
+:root {
+  color-scheme: light;
+
+  /* ---- Type ---- */
+  --font-body: ui-sans-serif, -apple-system, "Segoe UI", system-ui, sans-serif;
+  --font-display: var(--font-body);
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Scale: 16px base, ratio 1.25, plus a 14px step for dense UI */
+  --text-xs: 0.75rem;   /* 12px  captions, table meta */
+  --text-sm: 0.875rem;  /* 14px  dense UI, labels */
+  --text-base: 1rem;    /* 16px  body */
+  --text-lg: 1.25rem;   /* 20px  lead, card titles */
+  --text-xl: 1.5625rem; /* 25px  section headings */
+  --text-2xl: 1.953rem; /* 31px  page headings */
+  --text-3xl: 2.441rem; /* 39px  display */
+  --leading-tight: 1.15;  /* headings */
+  --leading-normal: 1.5;  /* body */
+  --measure: 68ch;        /* max line length for reading text */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* ---- Space: 4px base ---- */
+  --space-1: 0.25rem;  /*  4 */
+  --space-2: 0.5rem;   /*  8 */
+  --space-3: 0.75rem;  /* 12 */
+  --space-4: 1rem;     /* 16 */
+  --space-5: 1.5rem;   /* 24 */
+  --space-6: 2rem;     /* 32 */
+  --space-7: 3rem;     /* 48 */
+  --space-8: 4rem;     /* 64 */
+  --space-9: 6rem;     /* 96 */
+
+  /* ---- Radius: a project uses two of sm/md/lg, plus pill ---- */
+  --radius-sm: 6px;    /* inputs, small buttons, chips */
+  --radius-md: 10px;   /* buttons, cards */
+  --radius-lg: 16px;   /* panels holding md items with 6px padding (10 + 6) */
+  --radius-pill: 999px;
+
+  /* ---- Colour, light (neutral defaults; brand.css replaces bg, surface, fg,
+     muted, accent and focus) ---- */
+  --accent-h: 195;
+  --color-bg: oklch(0.975 0.004 250);
+  --color-surface: oklch(0.995 0.002 250);
+  --color-surface-2: oklch(0.945 0.006 250);   /* sunken, hover, table stripe */
+  --color-fg: oklch(0.24 0.012 250);
+  --color-muted: oklch(0.47 0.012 250);
+  --color-border: oklch(0.885 0.006 250);      /* dividers, decorative */
+  --color-border-strong: oklch(0.56 0.01 250); /* input and control edges, 3:1+ */
+  --color-accent: oklch(0.47 0.08 var(--accent-h));
+  --color-accent-hover: oklch(0.42 0.07 var(--accent-h));
+  --color-accent-fg: oklch(0.99 0 0);
+  --color-accent-soft: oklch(0.94 0.03 var(--accent-h));
+  --color-focus: var(--color-accent);
+  --color-success: oklch(0.47 0.11 150);
+  --color-warning: oklch(0.50 0.11 65);
+  --color-danger: oklch(0.50 0.17 27);
+
+  /* ---- Elevation: light mode uses soft layered shadows ---- */
+  --shadow-1: 0 1px 2px oklch(0.2 0.01 250 / 0.06), 0 1px 1px oklch(0.2 0.01 250 / 0.04);
+  --shadow-2: 0 4px 12px oklch(0.2 0.01 250 / 0.08), 0 1px 3px oklch(0.2 0.01 250 / 0.06);
+  --shadow-3: 0 12px 32px oklch(0.2 0.01 250 / 0.12), 0 2px 6px oklch(0.2 0.01 250 / 0.06);
+  --ring: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-focus);
+  --image-outline: oklch(0 0 0 / 0.1);
+
+  /* ---- Motion ---- */
+  --duration-instant: 100ms; /* press, toggle, tooltip */
+  --duration-fast: 150ms;    /* menus, small popovers */
+  --duration-normal: 200ms;  /* fades, standard state changes */
+  --duration-slow: 300ms;    /* panels, dialogs */
+  --duration-sheet: 450ms;   /* drawers, sheets */
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);        /* enter and most UI */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1); /* on-screen movement */
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);       /* leaving the screen only */
+  --press-scale: 0.97;
+
+  /* ---- Sizing and layers ---- */
+  --hit-min: 44px;         /* touch target; 40px in dense desktop UI; never under 24px */
+  --control-sm: 32px;
+  --control-md: 40px;
+  --control-lg: 48px;
+  --content-max: 72rem;
+  --z-dropdown: 10;
+  --z-sticky: 20;
+  --z-overlay: 30;
+  --z-modal: 40;
+  --z-toast: 50;
+}
+
+/* ---- Dark: designed, not inverted ---- */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --color-bg: oklch(0.18 0.008 250);
+    --color-surface: oklch(0.215 0.009 250);
+    --color-surface-2: oklch(0.25 0.01 250);
+    --color-fg: oklch(0.94 0.006 250);
+    --color-muted: oklch(0.72 0.01 250);
+    --color-border: oklch(0.32 0.01 250);
+    --color-border-strong: oklch(0.55 0.012 250);
+    --color-accent: oklch(0.76 0.09 var(--accent-h));
+    --color-accent-hover: oklch(0.82 0.08 var(--accent-h));
+    --color-accent-fg: oklch(0.18 0.02 var(--accent-h));
+    --color-accent-soft: oklch(0.30 0.04 var(--accent-h));
+    --color-success: oklch(0.76 0.12 150);
+    --color-warning: oklch(0.82 0.12 75);
+    --color-danger: oklch(0.72 0.14 27);
+    --shadow-1: 0 1px 2px oklch(0 0 0 / 0.4);
+    --shadow-2: 0 4px 12px oklch(0 0 0 / 0.45);
+    --shadow-3: 0 12px 32px oklch(0 0 0 / 0.55);
+    --image-outline: oklch(1 0 0 / 0.1);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: oklch(0.18 0.008 250);
+  --color-surface: oklch(0.215 0.009 250);
+  --color-surface-2: oklch(0.25 0.01 250);
+  --color-fg: oklch(0.94 0.006 250);
+  --color-muted: oklch(0.72 0.01 250);
+  --color-border: oklch(0.32 0.01 250);
+  --color-border-strong: oklch(0.55 0.012 250);
+  --color-accent: oklch(0.76 0.09 var(--accent-h));
+  --color-accent-hover: oklch(0.82 0.08 var(--accent-h));
+  --color-accent-fg: oklch(0.18 0.02 var(--accent-h));
+  --color-accent-soft: oklch(0.30 0.04 var(--accent-h));
+  --color-success: oklch(0.76 0.12 150);
+  --color-warning: oklch(0.82 0.12 75);
+  --color-danger: oklch(0.72 0.14 27);
+  --shadow-1: 0 1px 2px oklch(0 0 0 / 0.4);
+  --shadow-2: 0 4px 12px oklch(0 0 0 / 0.45);
+  --shadow-3: 0 12px 32px oklch(0 0 0 / 0.55);
+  --image-outline: oklch(1 0 0 / 0.1);
+}
+
+/* ---- Base: small defaults every page should have ---- */
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font: var(--weight-regular) var(--text-base) / var(--leading-normal) var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { font-family: var(--font-display); line-height: var(--leading-tight); text-wrap: balance; }
+p { text-wrap: pretty; max-width: var(--measure); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+img { outline: 1px solid var(--image-outline); outline-offset: -1px; }
+.num, td.num { font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}

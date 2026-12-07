@@ -1,0 +1,74 @@
+/*
+  Ben Breaux brand tokens, v1.0
+  Load AFTER tokens/base.css. This file changes only what the brand changes:
+  colour, type faces and the mark's colours. Scale, spacing, radius steps,
+  motion and sizes come from base.css.
+
+  Contrast (WCAG 2.x ratio), checked with tools/check_contrast.py:
+    light  text 16.40, muted 9.61, accent-strong 5.07, accent 3.46 (not for text)
+    dark   text 15.18, muted 6.58, accent 8.53; on surface: text 13.81, muted 5.98
+    button light 17.53 (white on ink), dark 15.18
+*/
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap");
+
+:root {
+  color-scheme: light;
+
+  /* Type: two families only */
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, -apple-system, "Segoe UI", system-ui, sans-serif;
+  --tracking-display: -0.035em;   /* headings, Space Grotesk 700 */
+  --tracking-name: -0.01em;       /* the name beside the mark, Space Grotesk 600 */
+
+  /* Colour, light: paper, ink, terracotta */
+  --color-bg: #FAF7F2;            /* paper */
+  --color-surface: #FFFFFF;       /* cards */
+  --color-fg: #1B1917;            /* ink */
+  --color-muted: #44403C;         /* body copy and captions */
+  --color-accent: #C2703D;        /* terracotta: focus ring, lines, icons. Not for text. */
+  --color-accent-strong: #9A5A2E; /* terracotta you can use for text on paper */
+  --color-btn: #1B1917;           /* buttons: pill, ink fill */
+  --color-btn-fg: #FFFFFF;
+  --color-btn-hover: #000000;
+  --color-focus: #C2703D;
+
+  /* The compass mark: FIXED in both themes, so the page always matches the tab icon */
+  --color-compass-ring: #201913;
+  --color-compass-face: #FAF7F2;
+  --color-compass-north: #C2703D;
+  --color-compass-north-shade: #9A5A2E;
+  --color-compass-south-lit: #44403C;
+  --color-compass-south: #201913;
+
+  /* Radius: buttons and chips are pills */
+  --radius-control: var(--radius-pill, 999px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --color-bg: #201913;
+    --color-surface: #2A2119;
+    --color-fg: #F5EFE6;
+    --color-muted: #A89E90;
+    --color-accent: #E8A87C;
+    --color-accent-strong: #E8A87C;
+    --color-btn: #F5EFE6;
+    --color-btn-fg: #201913;
+    --color-btn-hover: #FFFFFF;
+    --color-focus: #E8A87C;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #201913;
+  --color-surface: #2A2119;
+  --color-fg: #F5EFE6;
+  --color-muted: #A89E90;
+  --color-accent: #E8A87C;
+  --color-accent-strong: #E8A87C;
+  --color-btn: #F5EFE6;
+  --color-btn-fg: #201913;
+  --color-btn-hover: #FFFFFF;
+  --color-focus: #E8A87C;
+}
