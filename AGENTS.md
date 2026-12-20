@@ -11,7 +11,7 @@ You are an AI agent (or a person) about to build or change a website, app or pag
 5. `guides/CHECKLIST.md`: run it before you call anything done.
 
 Then copy what you need:
-- `tokens/base.css`, then `tokens/brand.css` (load in that order), or `tokens/tokens.json` for non-CSS tools.
+- `tokens/base.css`, then `tokens/brand.css`, then `tokens/sketchpad.css` for any site other than benbreaux.com (load in that order), or `tokens/tokens.json` for non-CSS tools.
 - `marks/`: the compass mark and its icon exports.
 - `components/`: the head block and lockup, the 404 page, a starter page.
 
@@ -19,7 +19,7 @@ Then copy what you need:
 
 1. **Use the files, don't redraw them.** Copy the mark, tokens and components. Never redraw the compass or pick colours by eye.
 2. **Tokens only.** No stray hex codes, pixel gaps, radii or durations in components. A missing value becomes a token, with the owner's OK.
-3. **Two fonts, one accent.** Space Grotesk and Inter. Terracotta is the only accent.
+3. **Two fonts, one accent.** Space Grotesk and Inter. Signal (warm orange) is the only accent. benbreaux.com uses the core tone; every other site also loads `tokens/sketchpad.css`.
 4. **WCAG 2.2 AA.** 4.5:1 for text, 3:1 for control edges and focus, visible focus, full keyboard use, reduced motion honoured, 44px touch targets.
 5. **Light and dark.** Every page follows the system theme. Check both.
 6. **Motion plays once.** `transform` and `opacity` only. Never `transition: all`. No loops.

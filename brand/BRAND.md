@@ -31,11 +31,11 @@ Colours are **fixed in both themes**, so the mark on the page always matches the
 
 | Part | Hex |
 |---|---|
-| Ring, south shade | `#201913` |
-| Face, hub | `#FAF7F2` |
-| North, lit | `#C2703D` |
-| North, shade | `#9A5A2E` |
-| South, lit | `#44403C` |
+| Ring, south shade | `#141413` |
+| Face, hub | `#FAF9F5` |
+| North, lit | `#D97757` |
+| North, shade | `#A8502F` |
+| South, lit | `#5E5D59` |
 
 One-colour version: the north half is solid and the south half is an outline, so it still points the way.
 
@@ -57,20 +57,28 @@ Don't:
 
 ## Colour
 
-| Role | Light | Dark |
-|---|---|---|
-| Background (paper) | `#FAF7F2` | `#201913` |
-| Surface (cards) | `#FFFFFF` | `#2A2119` |
-| Text (ink) | `#1B1917` | `#F5EFE6` |
-| Muted text | `#44403C` | `#A89E90` |
-| Accent: lines, focus, icons (not text) | `#C2703D` | `#E8A87C` |
-| Accent you can use for text | `#9A5A2E` | `#E8A87C` |
-| Button (pill) | `#1B1917`, white text | `#F5EFE6`, `#201913` text |
+Palette v2.1 "Chart & Compass" (Dec 2026): Anthropic-style warm neutrals with a map and ocean theme. Two tones of the same hues:
 
-- One accent hue: terracotta. No second accent, no gradients on text.
+- **Core** (`tokens/brand.css`): benbreaux.com only.
+- **Sketchpad** (`tokens/sketchpad.css`, loaded after brand.css): every other site. Lighter: graphite on bright sketch paper, chalk on slate at night.
+
+| Role | Core light | Core dark | Sketchpad light | Sketchpad dark |
+|---|---|---|---|---|
+| Background | `#FAF9F5` Paper | `#141413` Ink | `#FCFBF8` | `#232220` |
+| Surface (cards) | `#FFFFFF` | `#1F1E1B` | `#FFFFFF` | `#2D2C29` |
+| Text | `#141413` | `#FAF9F5` | `#2B2A27` graphite | `#EDEBE5` chalk |
+| Muted text | `#5E5D59` | `#B0AEA5` | `#66655F` | `#B7B5AC` |
+| Accent: lines, fills, icons | `#D97757` Signal | `#D97757` | `#D97757` | `#E89A7E` |
+| Accent text and focus ring | `#A8502F` Rust | `#D97757` | `#A8502F` | `#E89A7E` |
+| Button (pill) | `#141413`, white text | `#FAF9F5`, `#141413` text | `#2B2A27`, white text | `#EDEBE5`, `#232220` text |
+
+Extra hues, use sparingly: Ocean `#6A9BCC` (decoration; text only on dark) and Deep Ocean `#3E6D99` (secondary links on light, 5.2:1).
+
+- One accent hue: Signal. No gradients on text.
 - Roughly 60% neutral, 30% surface and structure, 10% accent.
 - Borders, sunken surfaces and success, warning and danger colours come from `tokens/base.css`.
-- Every text pair passes WCAG 2.2 AA (4.5:1). Light terracotta `#C2703D` on paper is 3.46:1, so it is for lines, focus rings and icons only. Use `#9A5A2E` for terracotta text.
+- Every text pair passes WCAG 2.2 AA (4.5:1). Signal `#D97757` on light paper is about 3:1, so it is never text on light; use Rust `#A8502F` for accent text and the light focus ring.
+- Earlier palette (v1, terracotta, Dec 2026): paper `#FAF7F2`, ink `#1B1917`, terracotta `#C2703D`, terracotta text `#9A5A2E`, dark `#201913`, dark accent `#E8A87C`. Kept here for undo.
 - Dark mode is designed, not inverted. Every page supports both, following the system setting.
 
 ## Type
