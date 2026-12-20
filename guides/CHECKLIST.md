@@ -5,7 +5,7 @@ Run every line. In your hand-off, say which ones you checked and which you could
 ## Brand
 - [ ] The compass mark is the file from `marks/`, not redrawn. Colours unchanged.
 - [ ] The name lockup links home: 36px mark, 0.5rem gap, Space Grotesk 600.
-- [ ] Two fonts only (Space Grotesk, Inter). One accent (terracotta).
+- [ ] Two fonts only (Space Grotesk, Inter). One accent (Signal). Sketchpad tone on every site but benbreaux.com.
 - [ ] Every colour, space, radius and duration comes from the tokens.
 - [ ] Buttons and chips are pills.
 - [ ] Copy follows "Voice" in `brand/BRAND.md`. New copy about Ben is marked for his review.

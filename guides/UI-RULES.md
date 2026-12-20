@@ -32,10 +32,10 @@ Strip the styling and look at the bare structure. If it is still the template, c
 
 ## 4. Colour
 
-- Design the hierarchy in greyscale first, then add terracotta last and sparingly.
+- Design the hierarchy in greyscale first, then add Signal last and sparingly.
 - Buttons are ranked by importance (primary ink pill, secondary outline pill, quiet text link), not coloured by meaning. Red is only for destructive actions.
 - Never use colour alone: pair success, error, selected and required states with an icon, text or shape.
-- Charts: use ink, muted ink and terracotta first; add more series colours only when the data needs them, and check each one for contrast in both themes.
+- Charts: use ink, muted ink and Signal first; add more series colours only when the data needs them, and check each one for contrast in both themes.
 
 ## 5. Layout and spacing
 

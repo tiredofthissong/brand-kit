@@ -18,19 +18,19 @@
 VOICE: calm, guiding, crafted; the brand's own house page.
 IDEA: a field guide handed to a builder: a cover, then chapters.
 PICTURE: the compass mark at every size it ships, beside the palette.
-COLOUR and TYPE: paper, ink, terracotta; Space Grotesk + Inter (the brand itself).
+COLOUR and TYPE: paper, ink, Signal (v2.1 sketchpad tone); Space Grotesk + Inter (the brand itself).
 LAYOUT: cover band, sticky chapter tabs, one chapter at a time, components in frames.
 */
 :root{color-scheme:light dark;
---bg:light-dark(#FAF7F2,#201913);--surface:light-dark(#FFFFFF,#2A2119);--ink:light-dark(#1B1917,#F5EFE6);
---muted:light-dark(#44403C,#A89E90);--accent:light-dark(#C2703D,#E8A87C);--accent-t:light-dark(#9A5A2E,#E8A87C);
---line:light-dark(#E7E0D4,#3A2E24);--btn:light-dark(#1B1917,#F5EFE6);--btn-fg:light-dark(#FFFFFF,#201913);
+--bg:light-dark(#FCFBF8,#232220);--surface:light-dark(#FFFFFF,#2D2C29);--ink:light-dark(#2B2A27,#EDEBE5);
+--muted:light-dark(#66655F,#B7B5AC);--accent:light-dark(#D97757,#E89A7E);--accent-t:light-dark(#A8502F,#E89A7E);
+--line:light-dark(#ECEAE2,#3C3B36);--btn:light-dark(#2B2A27,#EDEBE5);--btn-fg:light-dark(#FFFFFF,#232220);
 --fd:"Space Grotesk","Inter",ui-sans-serif,system-ui,sans-serif;--fb:"Inter",ui-sans-serif,system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--fb);overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:var(--accent-t)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+:focus-visible{outline:2px solid var(--accent-t);outline-offset:2px}
 .band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
 .brand{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;color:var(--ink);text-decoration:none;font:600 1.25rem/1 var(--fd);letter-spacing:-.01em}
@@ -89,9 +89,9 @@ h1{font:700 clamp(32px,5vw,52px)/1.05 var(--fd);letter-spacing:-.035em;margin:0 
     <div class="plate" aria-label="The compass mark and palette">
       <div class="sizes" id="sizes"></div>
       <div class="mono">
-        <span style="background:#FAF7F2;color:#1B1917"><svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><use href="#mono"/></svg></span>
-        <span style="background:#201913;color:#F5EFE6"><svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><use href="#mono"/></svg></span>
-        <span style="background:#C2703D;color:#FFFFFF"><svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><use href="#mono"/></svg></span>
+        <span style="background:#FCFBF8;color:#2B2A27"><svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><use href="#mono"/></svg></span>
+        <span style="background:#232220;color:#EDEBE5"><svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><use href="#mono"/></svg></span>
+        <span style="background:#D97757;color:#FFFFFF"><svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><use href="#mono"/></svg></span>
       </div>
       <div class="sw" id="sw"></div>
     </div>
@@ -117,7 +117,7 @@ h1{font:700 clamp(32px,5vw,52px)/1.05 var(--fd);letter-spacing:-.035em;margin:0 
 </main>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="mark" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#201913"/><circle cx="32" cy="32" r="23" fill="#FAF7F2"/><path d="M32 9V14M32 50V55M9 32H14M50 32H55" stroke="#201913" stroke-width="3"/><path d="M48 16L27 27L32 32Z" fill="#C2703D"/><path d="M48 16L32 32L37 37Z" fill="#9A5A2E"/><path d="M16 48L27 27L32 32Z" fill="#44403C"/><path d="M16 48L32 32L37 37Z" fill="#201913"/><circle cx="32" cy="32" r="4" fill="#FAF7F2"/></symbol>
+  <symbol id="mark" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#141413"/><circle cx="32" cy="32" r="23" fill="#FAF9F5"/><path d="M32 9V14M32 50V55M9 32H14M50 32H55" stroke="#141413" stroke-width="3"/><path d="M48 16L27 27L32 32Z" fill="#D97757"/><path d="M48 16L32 32L37 37Z" fill="#A8502F"/><path d="M16 48L27 27L32 32Z" fill="#5E5D59"/><path d="M16 48L32 32L37 37Z" fill="#141413"/><circle cx="32" cy="32" r="4" fill="#FAF9F5"/></symbol>
   <symbol id="mono" viewBox="0 0 64 64"><path fill="currentColor" fill-rule="evenodd" d="M32 3a29 29 0 1 0 0.001 0ZM32 9a23 23 0 1 1 -0.001 0Z"/><path d="M32 9V14M32 50V55M9 32H14M50 32H55" fill="none" stroke="currentColor" stroke-width="3"/><path fill="currentColor" d="M48 16L37 37L27 27Z"/><path d="M16 48L27 27L37 37Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
 </svg>
 
@@ -132,8 +132,8 @@ h1{font:700 clamp(32px,5vw,52px)/1.05 var(--fd);letter-spacing:-.035em;margin:0 
   document.getElementById('sizes').innerHTML = [16,24,32,36,64,112].map(n =>
     `<figure><svg viewBox="0 0 64 64" width="${n}" height="${n}" aria-hidden="true"><use href="#mark"/></svg>${n}px</figure>`).join('');
 
-  const sw = [["Paper","#FAF7F2","#1B1917"],["Ink","#1B1917","#FAF7F2"],["Terracotta","#C2703D","#1B1917"],["Terracotta text","#9A5A2E","#FFFFFF"],
-              ["Night paper","#201913","#F5EFE6"],["Night surface","#2A2119","#F5EFE6"],["Night ink","#F5EFE6","#201913"],["Night accent","#E8A87C","#201913"]];
+  const sw = [["Sketch paper","#FCFBF8","#2B2A27"],["Graphite","#2B2A27","#FCFBF8"],["Signal","#D97757","#2B2A27"],["Rust (accent text)","#A8502F","#FFFFFF"],
+              ["Slate","#232220","#EDEBE5"],["Slate surface","#2D2C29","#EDEBE5"],["Chalk","#EDEBE5","#232220"],["Night accent","#E89A7E","#232220"]];
   document.getElementById('sw').innerHTML = sw.map(([n,bg,fg]) =>
     `<div style="background:${bg};color:${fg};box-shadow:inset 0 0 0 1px rgb(0 0 0/.08)"><b>${esc(n)}</b>${bg}</div>`).join('');
 

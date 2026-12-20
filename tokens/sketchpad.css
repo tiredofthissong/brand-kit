@@ -1,0 +1,51 @@
+/*
+  Ben Breaux brand tokens: the "sketchpad" tone (palette v2.1, Dec 2026).
+  Load AFTER tokens/base.css and tokens/brand.css on every site except
+  benbreaux.com. Same hues as the core tone, lighter feel: graphite on bright
+  sketch paper by day, chalk on slate by night. The compass mark keeps the
+  core colours from brand.css, so every tab icon matches.
+
+  Contrast (WCAG 2.x ratio):
+    light  text 13.87, muted 5.65, accent-strong (Rust) 5.27, focus 5.27, accent 3.02 (not for text)
+    dark   text 13.33, muted 7.73, accent 7.08; on surface: text 11.71, muted 6.79, accent 6.22
+    button light 14.35 (white on graphite), dark 13.33
+*/
+:root {
+  --color-bg: #FCFBF8;            /* sketch paper */
+  --color-surface: #FFFFFF;
+  --color-fg: #2B2A27;            /* graphite */
+  --color-muted: #66655F;
+  --color-accent: #D97757;        /* Signal: lines, fills, icons. Not for text. */
+  --color-accent-strong: #A8502F; /* Rust: accent text */
+  --color-btn: #2B2A27;
+  --color-btn-fg: #FFFFFF;
+  --color-btn-hover: #141413;
+  --color-focus: #A8502F;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #232220;          /* slate */
+    --color-surface: #2D2C29;
+    --color-fg: #EDEBE5;          /* chalk */
+    --color-muted: #B7B5AC;
+    --color-accent: #E89A7E;
+    --color-accent-strong: #E89A7E;
+    --color-btn: #EDEBE5;
+    --color-btn-fg: #232220;
+    --color-btn-hover: #FFFFFF;
+    --color-focus: #E89A7E;
+  }
+}
+:root[data-theme="dark"] {
+  --color-bg: #232220;
+  --color-surface: #2D2C29;
+  --color-fg: #EDEBE5;
+  --color-muted: #B7B5AC;
+  --color-accent: #E89A7E;
+  --color-accent-strong: #E89A7E;
+  --color-btn: #EDEBE5;
+  --color-btn-fg: #232220;
+  --color-btn-hover: #FFFFFF;
+  --color-focus: #E89A7E;
+}

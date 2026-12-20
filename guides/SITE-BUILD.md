@@ -72,7 +72,7 @@ Static first. Add server code only when the job needs it.
 
 - Create the Access application **before** the first deploy, so the app is never public.
 - One policy that allows only Ben's own identity. Session length to suit the app.
-- The Access sign-in page is branded once for all apps: organisation name "Ben Breaux", logo `apple-touch-icon.png` from the main site, background `#FAF7F2`.
+- The Access sign-in page is branded once for all apps: organisation name "Ben Breaux", logo `apple-touch-icon.png` from the main site, background `#FCFBF8` (sketchpad paper; v1 was `#FAF7F2`).
 - Behind Access, a visitor without access sees the sign-in page, not a 404. That is expected.
 
 ## Redirect domains
@@ -95,7 +95,7 @@ The `via` value shows which domain sent the visitor.
 
 - Paste the `<head>` block from `components/head.html`.
 - Icon files at the site root: `favicon.ico` (16 + 32), `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` (180). All are in `marks/`.
-- `theme-color` for light (`#FAF7F2`) and dark (`#201913`).
+- `theme-color` for light (`#FCFBF8`) and dark (`#232220`) on sketchpad sites; benbreaux.com uses `#FAF9F5` and `#141413`.
 
 ## Email
 

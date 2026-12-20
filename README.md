@@ -41,8 +41,8 @@ Site files (kit.bromo.cc): index.html (reads kit.json and the .md files),
 ## The brand in one minute
 
 - **Idea:** the visitor is lost; Ben Breaux is the compass. Calm, guiding, crafted.
-- **Mark:** a compass with a two-tone terracotta needle. Same file everywhere.
-- **Colour:** paper `#FAF7F2`, ink `#1B1917`, terracotta `#C2703D`. Designed dark mode.
+- **Mark:** a compass with a two-tone Signal (warm orange) needle. Same file everywhere.
+- **Colour:** palette v2.1 "Chart & Compass": paper `#FAF9F5`, ink `#141413`, Signal `#D97757`, Rust `#A8502F` for accent text. benbreaux.com uses the core tone; every other site adds the lighter sketchpad tone (`tokens/sketchpad.css`). Designed dark mode.
 - **Type:** Space Grotesk for headings, Inter for text. Two families only.
 - **Shape:** pill buttons. **Motion:** plays once, then rests.
 
